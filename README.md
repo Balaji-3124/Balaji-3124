@@ -111,18 +111,15 @@ I'm a Python Developer focused on building practical and user-friendly applicati
 
 <br>
 
-- #### Expense Tracker
+- #### MediCare Hospital Management
 
   <img src="./images/project-1.png" width="400" align="right" />
 
-  &nbsp;&nbsp;&nbsp;&nbsp;A simple expense management application built to track income and daily
-  expenses efficiently. It allows users to record transactions, monitor
-  their spending and manage their monthly financial activities in a simple
-  and organized way.
+  &nbsp;&nbsp;&nbsp;&nbsp;A full-stack Hospital Management System built with Python and Django to streamline hospital operations, manage patient records, doctor information, and department activities through a centralized, user-friendly web application with secure authentication and dynamic dashboards.
   <br><br>
-  <strong>Tech:</strong> Python · SQLite
+  <strong>Tech:</strong> Python · Django · SQLite · HTML · CSS
   <br><br>
-  <a href="YOUR_REPOSITORY_LINK">
+  <a href="medicare-hospital-management-webs.vercel.app">
   <img src="https://img.shields.io/badge/View%20Repository-3776AB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
   <br clear="right">
