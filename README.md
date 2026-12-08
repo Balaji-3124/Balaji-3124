@@ -112,7 +112,7 @@ I'm a Python Developer focused on building practical and user-friendly applicati
 <br>
 
 - #### MediCare Hospital Management
-<a href="medicare-hospital-management-webs.vercel.app">
+<a href="https://medicare-hospital-management-webs.vercel.app/">
   <img src="./images/project-3.png" width="400" align="right" />
 </a>
   &nbsp;&nbsp;&nbsp;&nbsp;A full-stack Hospital Management System built with Python and Django to streamline hospital operations, manage patient records, doctor information, and department activities through a centralized, user-friendly web application with secure authentication and dynamic dashboards.
