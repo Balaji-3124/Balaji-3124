@@ -75,18 +75,16 @@ I'm a Python Developer focused on building practical and user-friendly applicati
 
 ### Featured Projects
 
-- #### Spicy Hunt
+- #### Portfoilo
 
+<a href="https://balaji-webs.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="./images/project-2.png" width="400" align="right" />
-
-  &nbsp;&nbsp;&nbsp;&nbsp;A responsive restaurant website designed to provide a clean, modern and
-  user-friendly experience for browsing food items and exploring restaurant
-  information. The website focuses on an attractive interface, responsive
-  design and a smooth user experience across different screen sizes.
+</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;Personal Developer Portfolio showcasing my skills, projects, and experience in Python, Django, React, and Full-Stack Web Development.
   <br><br>
   <strong>Tech:</strong> React.js · Vite · Tailwind CSS
   <br><br>
-  <a href="YOUR_REPOSITORY_LINK">
+  <a href="https://github.com/Balaji-3124/portfolio">
   <img src="https://img.shields.io/badge/View%20Repository-3776AB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
   <br clear="right">
@@ -112,7 +110,7 @@ I'm a Python Developer focused on building practical and user-friendly applicati
 <br>
 
 - #### MediCare Hospital Management
-<a href="https://medicare-hospital-management-webs.vercel.app/">
+<a href="https://medicare-hospital-management-webs.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="./images/project-3.png" width="400" align="right" />
 </a>
   &nbsp;&nbsp;&nbsp;&nbsp;A full-stack Hospital Management System built with Python and Django to streamline hospital operations, manage patient records, doctor information, and department activities through a centralized, user-friendly web application with secure authentication and dynamic dashboards.
