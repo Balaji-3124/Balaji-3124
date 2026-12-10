@@ -93,8 +93,9 @@ I'm a Python Developer focused on building practical and user-friendly applicati
 
 - #### Alumni Management System
 
+ <a href="https://alumni-management-system-webs.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="./images/project-1.png" width="400" align="right" />
-
+</a>
   &nbsp;&nbsp;&nbsp;&nbsp;A web-based application designed to manage alumni information, profiles and
   activities in an organized and efficient way. The system helps maintain
   alumni records, manage important details and make alumni information
@@ -102,7 +103,7 @@ I'm a Python Developer focused on building practical and user-friendly applicati
   <br><br>
   <strong>Tech:</strong> Python · Django · PostgreSQL
   <br><br>
-  <a href="YOUR_REPOSITORY_LINK">
+  <a href="https://github.com/Balaji-3124/Alumini-Management-System">
   <img src="https://img.shields.io/badge/View%20Repository-3776AB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
   <br clear="right">
